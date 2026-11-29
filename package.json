@@ -1,0 +1,10 @@
+{
+  "name": "ai-for-seniors-guide",
+  "version": "1.0.0",
+  "description": "Plain-English beginner manual for seniors learning AI chatbots, video calls, photo sharing, and scam-spotting. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

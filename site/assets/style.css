@@ -1,0 +1,149 @@
+/* Asdale Dynamics, LLC - AI Beginner Manual for Seniors
+   Large-print friendly, high contrast, simple navigation. */
+
+html {
+  font-size: 20px; /* large print by default */
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #1a1a1a;
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #0b3d62;
+  color: #ffffff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.8rem;
+}
+
+header p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #cfe3f2;
+}
+
+nav {
+  background: #e8f0f7;
+  padding: 0.75rem 1rem;
+  border-bottom: 4px solid #0b3d62;
+}
+
+nav a {
+  color: #0b3d62;
+  text-decoration: none;
+  margin-right: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  color: #0b3d62;
+  border-bottom: 2px solid #0b3d62;
+  padding-bottom: 0.4rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+  color: #145084;
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+ul, ol {
+  margin: 0 0 1rem 1.5rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+th, td {
+  border: 1px solid #9db4c8;
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+th {
+  background: #e8f0f7;
+}
+
+pre {
+  background: #f4f7fa;
+  border: 1px solid #c9d6e3;
+  padding: 1rem;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 1rem;
+}
+
+.cheat-sheet {
+  border: 3px solid #0b3d62;
+  background: #eef4fa;
+  padding: 1.2rem;
+  margin: 1.5rem 0;
+  border-radius: 8px;
+}
+
+.credit {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #c9d6e3;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+footer {
+  background: #0b3d62;
+  color: #cfe3f2;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: #9ec8e6;
+}
+
+.print-hint {
+  color: #556577;
+  font-size: 0.95rem;
+}
+
+@media print {
+  body { font-size: 16px; }
+  header, nav, footer { display: none; }
+  main { max-width: none; padding: 0; }
+  .print-hint { display: none; }
+}

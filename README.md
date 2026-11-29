@@ -1,14 +1,14 @@
 # AI Beginner Manual for Seniors
 
-A plain-English, step-by-step beginner manual for seniors learning everyday technology: AI chatbots, video calls, photo sharing, and scam-spotting. Large-print friendly and printable. No account, no API keys, nothing to buy.
+A plain-English, step-by-step beginner manual for seniors who want to use everyday technology: AI chatbots, video calls, photo sharing, and scam-spotting. Large-print friendly and printable. No account, no API keys, nothing to buy.
 
-Published by **Asdale Dynamics, LLC** &mdash; founded by Dylan Asdale, a registered nurse turned AI author (Indiana, formed October 2026). His book *The Massive AI Manual* and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.
+Published by **Asdale Dynamics, LLC** — founded by Dylan Asdale, a registered nurse turned AI author (Indiana, formed October 2026). His book *The Massive AI Manual* and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.
 
 ## What is inside
 
-- `docs/` &mdash; Markdown guides you can read or print
-- `site/` &mdash; a static HTML website you can open in any browser, offline
-- `LICENSE` &mdash; MIT license, Copyright (c) 2026 Asdale Dynamics, LLC
+- `docs/` — Markdown guides you can read or print
+- `site/` — a static HTML website you can open in any browser, offline
+- `LICENSE` — MIT license, Copyright (c) 2026 Asdale Dynamics, LLC
 
 ## Usage
 
@@ -27,7 +27,7 @@ xdg-open site/index.html
 
 Or just double-click `site/index.html` in your file folder.
 
-Print any page for a large-print cheat sheet: open the page in your browser, then choose File &gt; Print.
+Print any page for a large-print cheat sheet: open the page in your browser, then choose File > Print.
 
 Read the Markdown guides:
 
@@ -47,14 +47,14 @@ npm test
 
 ## Contents
 
-1. [Using an AI Chatbot](./docs/01-chatbots.md) &mdash; what a chatbot is and how to talk to one safely
-2. [Making Video Calls](./docs/02-video-calls.md) &mdash; how to see family and friends on screen
-3. [Sharing Photos Online](./docs/03-photo-sharing.md) &mdash; how to send pictures to loved ones
-4. [Spotting Scams](./docs/04-scams.md) &mdash; how to recognize tricksters and stay safe
+1. [Using an AI Chatbot](./docs/01-chatbots.md) — what a chatbot is and how to talk to one safely
+2. [Making Video Calls](./docs/02-video-calls.md) — how to see family and friends on screen
+3. [Sharing Photos Online](./docs/03-photo-sharing.md) — how to send pictures to loved ones
+4. [Spotting Scams](./docs/04-scams.md) — how to recognize tricksters and stay safe
 
 ## Who this is for
 
-Seniors 65+ with little or no tech experience who do not want to create accounts, manage API keys, or rely on family for every click. Written for Dylan Asdale's audience &mdash; people who want AI explained "like a friend would."
+Seniors 65+ with little or no tech experience who do not want to create accounts, manage API keys, or rely on family for every click. Written for Dylan Asdale's audience — people who want AI explained "like a friend would."
 
 ## About Asdale Dynamics, LLC
 

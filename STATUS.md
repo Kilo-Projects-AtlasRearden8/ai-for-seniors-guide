@@ -4,12 +4,12 @@
 
 A beginner manual for seniors learning everyday AI and communication technology, published by **Asdale Dynamics, LLC** (founded by Dylan Asdale, registered nurse and AI author, Indiana, formed October 2026).
 
-Scope: four plain-English, step-by-step guides plus a static HTML site. No accounts, no API keys, nothing to buy, no medical advice.
+Scope: four plain-English, step-by-step guides plus a static HTML site. No accounts, no API keys, nothing to buy, no medical advice. Large-print friendly and printable. Kept scope small per the quality gate.
 
 ## Files built
 
 - `idea.md` — STEP 0 idea record with VERDICT: BUILD
-- `README.md` — project overview with a Usage section containing copy-paste commands
+- `README.md` — project overview with a Usage section containing copy-paste commands; credits Asdale Dynamics, LLC
 - `LICENSE` — MIT license, Copyright (c) 2026 Asdale Dynamics, LLC
 - `package.json` — npm project with `test` script (`node --test`)
 - `test/manual.test.js` — automated offline checks (9 tests, all passing)
@@ -19,7 +19,7 @@ Scope: four plain-English, step-by-step guides plus a static HTML site. No accou
 - `docs/03-photo-sharing.md` — sharing photos by text, email, WhatsApp, Google Photos, Facebook
 - `docs/04-scams.md` — spotting and avoiding common scams
 - `site/index.html`, `site/chatbots.html`, `site/video-calls.html`, `site/photo-sharing.html`, `site/scams.html` — static HTML site
-- `site/assets/style.css` — large-print friendly stylesheet (20px base font, high contrast)
+- `site/assets/style.css` — large-print friendly stylesheet (20px base font, high contrast, print-friendly)
 - `STATUS.md` — this file
 
 ## Verification results
